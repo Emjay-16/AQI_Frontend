@@ -28,10 +28,17 @@
 
 ## เทคโนโลยี
 
+ไอคอนเทคโนโลยีหลัก:
+
+[![Next.js, React, TypeScript, ESLint, and Tailwind CSS](https://skillicons.dev/icons?i=nextjs,react,ts,eslint,tailwind&perline=5)](https://skillicons.dev)
+
 - [Next.js 15](https://nextjs.org/) และ [React 19](https://react.dev/) — เว็บแอปและระบบ routing แบบ App Router
 - [TypeScript](https://www.typescriptlang.org/) — ภาษาและ type checking
 - [ESLint](https://eslint.org/) — ตรวจรูปแบบและปัญหาในโค้ด
 - [Tailwind CSS 4](https://tailwindcss.com/) ผ่าน PostCSS — เครื่องมือ CSS ที่ตั้งค่าไว้ในโปรเจกต์; หน้าปัจจุบันใช้ CSS แยกใน `src/styles/` เป็นหลัก
+
+ไลบรารีเพิ่มเติม:
+
 - [Axios](https://axios-http.com/) — เรียก API
 - [Lucide React](https://lucide.dev/) — ไอคอน
 - [React Hot Toast](https://react-hot-toast.com/) — แจ้งเตือนใน UI
