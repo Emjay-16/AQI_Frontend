@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌬️ AQI Project - RMUTI
 
-## Getting Started
+โปรเจกต์สำหรับตรวจวัดคุณภาพอากาศ จากเซนเซอร์ฝุ่นและ CO2 โดยใช้ LILYGO T-A7670E 4G
+มีการวัดค่าจากเซนเซอร์ SCD41 และ SPS30 แล้วส่งข้อมูลผ่าน 4G
 
-First, run the development server:
+## 📦 โครงสร้างโปรเจกต์
+- `Hardware/` - โค้ดฝั่ง LILYGO T-A7670E 4G และ เซนเซอร์ สำหรับเชื่อมต่อเซนเซอร์ และการส่งข้อมูลผ่าน 4G
+- `Frontend/` - เว็บแดชบอร์ดจะใช้ Next.js สำหรับแสดงข้อมูล
+- `Backend/` - FastAPI API สำหรับรับข้อมูลจาก ESP32
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 🔧 อุปกรณ์ที่ใช้
+- LILYGO T-A7670E 4G
+- เซนเซอร์ SCD4x (CO2, Temp, Humidity)
+- เซนเซอร์ SPS30 (PM1.0, PM2.5, PM4, PM10)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+#### 🔧 ซอฟแวร์ที่ใช้
+- InfluxDB และ PostgreSQL
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+#### 🚀 ฟีเจอร์
+- แสดงข้อมูลแบบ real-time ผ่านแดชบอร์ด
+- สมาชิกสามารถล็อกอินเพื่อดูข้อมูลย้อนหลัง
+- ระบบยืนยันอีเมลกันสแปม
 
-## Learn More
+# AQI Project
 
-To learn more about Next.js, take a look at the following resources:
+เว็บแอปสำหรับแสดงและจัดการข้อมูลคุณภาพอากาศ (Air Quality Index: AQI) มีส่วนติดต่อผู้ใช้ภาษาไทยสำหรับแดชบอร์ด การจัดการโหนดและผู้ใช้ รวมถึงหน้าสมัครสมาชิกและเข้าสู่ระบบ
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## เทคโนโลยี
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Next.js 15](https://nextjs.org/) และ [React 19](https://react.dev/) — เว็บแอปและระบบ routing แบบ App Router
+- [TypeScript](https://www.typescriptlang.org/) — ภาษาและ type checking
+- [ESLint](https://eslint.org/) — ตรวจรูปแบบและปัญหาในโค้ด
+- [Tailwind CSS 4](https://tailwindcss.com/) ผ่าน PostCSS — เครื่องมือ CSS ที่ตั้งค่าไว้ในโปรเจกต์; หน้าปัจจุบันใช้ CSS แยกใน `src/styles/` เป็นหลัก
+- [Axios](https://axios-http.com/) — เรียก API
+- [Lucide React](https://lucide.dev/) — ไอคอน
+- [React Hot Toast](https://react-hot-toast.com/) — แจ้งเตือนใน UI
+- [Nodemailer](https://nodemailer.com/) — dependency สำหรับส่งอีเมล
